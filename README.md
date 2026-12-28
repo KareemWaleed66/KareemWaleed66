@@ -1,4 +1,3 @@
-# Kareem Waleed
 # Hi, I'm Kareem Waleed 
 
 **Data Analyst** who turns raw data into clear dashboards and insights.
